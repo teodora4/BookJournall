@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Authors</title>
+
+    <link rel="stylesheet" href="/css/books.css">
+    <link rel="stylesheet" href="/css/sidebar.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="wrapper">
+
+        <div id="sidebar-container"></div>
+
+        <div class="books-main">
+
+            <nav class="navbar navbar-expand navbar-light navbar-bg">
+                <a class="sidebar-toggle js-sidebar-toggle">
+                    <i class="hamburger align-self-center"></i>
+                </a>
+            </nav>
+
+            <main class="authors-page">
+
+                <header class="authors-header">
+                    <h1>Authors</h1>
+                </header>
+
+                <section class="books-controls">
+
+                    <input type="text" id="searchInputA" placeholder="Search authors..." oninput="searchAuthors()">
+
+                    <select id="sortAuthors" onchange="sortAuthors()">
+                        <option value="">Sort by</option>
+                        <option value="azA">A-Z</option>
+                        <option value="zaA">Z-A</option>
+                    </select>
+
+                </section>
+
+
+                <div class="card flex-fill" style="padding: 15px;" id="authors-list">
+                </div>
+            </main>
+
+        </div>
+
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script src="/static/js/app.js"></script>
+    <script src="/js/sidebar.js?ver=1.0"></script>
+    <script src="/js/app.js?ver=1.0"></script>
+
+    <script>
+        loadAuthors();
+    </script>
+
+</html>

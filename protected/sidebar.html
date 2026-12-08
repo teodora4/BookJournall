@@ -1,0 +1,56 @@
+<nav id="sidebar" class="sidebar js-sidebar">
+    <div class="sidebar-content js-simplebar">
+
+        <a class="sidebar-brand" href="/dashboard">
+            <span class="align-middle">BookJournal</span>
+        </a>
+
+        <ul class="sidebar-nav">
+
+            <li class="sidebar-header">
+                Pages
+            </li>
+
+            <li class="sidebar-item" data-page="dashboard">
+                <a class="sidebar-link" href="/dashboard">
+                    <i class="align-middle" data-feather="sliders"></i>
+                    <span class="align-middle">Dashboard</span>
+                </a>
+            </li>
+
+            <li class="sidebar-item" data-page="books">
+                <a class="sidebar-link" href="/books">
+                    <i class="align-middle" data-feather="book"></i>
+                    <span class="align-middle">Books</span>
+                </a>
+            </li>
+            <li class="sidebar-item">
+    <a data-bs-target="#library"
+       data-bs-toggle="collapse"
+       class="sidebar-link collapsed">
+
+        <i class="align-middle" data-feather="book-open"></i>
+        <span class="align-middle">Library</span>
+
+        <i class="library-arrow" data-feather="chevron-down"></i>
+    </a>
+
+    <ul id="library"
+        class="sidebar-dropdown list-unstyled collapse"
+        data-bs-parent="#sidebar">
+
+        <li class="sidebar-item">
+            <a class="sidebar-link" href="/authors">Authors</a>
+        </li>
+
+        <li class="sidebar-item">
+            <a class="sidebar-link" href="/genres">Genres</a>
+        </li>
+
+    </ul>
+</li>
+
+        </ul>
+
+    </div>
+</nav>

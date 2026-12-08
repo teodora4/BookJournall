@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="sr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Book Diary</title>
+</head>
+
+<body>
+    <h1>Hello, Book Diary!</h1>
+
+    <hr>
+    <button id="check-api-button">
+        Proveri API
+    </button>
+
+    <p id="api-message"></p>
+    <hr>
+
+    <h2>Moje knjige</h2>
+
+    <button id="load-books-button" onclick="loadBooks('dashboard')">
+        Učitaj knjige
+    </button>
+
+    <div id="book-list"></div>
+
+    <button id="count-books" onclick="countBooks()">
+        Prebroj knjige
+    </button>
+    <div id="bookCount"></div>
+
+    <button id=" firstEl" onclick="firstEl()">
+        Prva knjiga
+    </button>
+    <div id="first"></div>
+
+    <button id=" tolkin" onclick="tolkin()">
+        Prikazi sve knjige od Tolkina
+    </button>
+    <div id="tolkin"></div>
+    <button onclick="getUsers()">
+        Svi useri
+    </button>
+
+    <div id="users-list"></div>
+    <input type="text" id="title" placeholder="Unesi title">
+    <input type="text" id="author" placeholder="Unesi autor">
+    <input type="text" id="readingSt" placeholder="Unesi reading statu">
+    <input type="text" id="genre" placeholder="Unesi zanr">
+    <button id="addBook" onclick="(addBook())"> Dodaj knjigu </button>
+    <div id="addb"></div>
+    <br>
+    <input type="text" id="deletetext" placeholder="Izbrisi specificnog usera">
+    <button id="deletebutton" onclick="deleteUserBySId()">Delete User</button>
+    <div id="deleted"> </div>
+
+    <input type="text" id="addName" placeholder="Unesi ime">
+    <input type="password" id="addPassword" placeholder="Unesi lozinku">
+    <button id="add" onclick="addNewUser()"> Dodajte novog korisnika </button>
+    <div id="addd"> </div>
+    <input type="text" id="idEl" placeholder="Unesti id">
+    <input type="text" id="editTitle" placeholder="Unesi novi naslov">
+    <input type="text" id="editAuthor" placeholder="Unesi novog autora">
+    <input type="text" id="editGenre" placeholder="Unesi novi zanr">
+    <input type="text" id="editReadings" placeholder="Unesi novo stanje citanja">
+    <button id="edit" onclick="edit()">Edit</button>
+    <div id="editt"></div>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="/js/app.js?ver=1.0"></script>
+
+
+</body>
+
+</html>

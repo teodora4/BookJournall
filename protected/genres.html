@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Genres</title>
+
+    <link rel="stylesheet" href="/css/books.css">
+    <link rel="stylesheet" href="/css/sidebar.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="wrapper">
+
+        <div id="sidebar-container"></div>
+
+        <div class="books-main">
+
+            <nav class="navbar navbar-expand navbar-light navbar-bg">
+                <a class="sidebar-toggle js-sidebar-toggle">
+                    <i class="hamburger align-self-center"></i>
+                </a>
+            </nav>
+
+            <main class="genres-page">
+
+                <header class="genres-header">
+                    <h1>Genres</h1>
+                </header>
+
+                <section class="books-controls">
+
+                    <input type="text" id="searchInputG" placeholder="Search genres..." oninput="searchGenres()">
+
+                    <select id="sortGenres" onchange="sortGenres()">
+                        <option value="">Sort by</option>
+                        <option value="azG">A-Z</option>
+                        <option value="zaG">Z-A</option>
+                    </select>
+
+                </section>
+
+
+                <div class="card flex-fill" style="padding: 15px;" id="genres-list">
+                </div>
+            </main>
+
+        </div>
+
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script src="/static/js/app.js"></script>
+    <script src="/js/sidebar.js?ver=1.0"></script>
+    <script src="/js/app.js?ver=1.0"></script>
+
+    <script>
+        loadGenres();
+    </script>
+
+</html>

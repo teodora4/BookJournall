@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>OneBookPage</title>
+
+    <link rel="stylesheet" href="/css/books.css">
+    <link rel="stylesheet" href="/css/sidebar.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="wrapper">
+
+        <div id="sidebar-container"></div>
+
+        <div class="books-main">
+
+            <nav class="navbar navbar-expand navbar-light navbar-bg">
+                <a class="sidebar-toggle js-sidebar-toggle">
+                    <i class="hamburger align-self-center"></i>
+                </a>
+            </nav>
+
+            <main class="book-page">
+
+                <div class="book-details-container">
+
+                    <div class="book-details-cover">
+                        <img id="bookCover" src="" alt="Book cover">
+                    </div>
+
+                    <div class="book-details-info">
+
+                        <h1 id="bookTitleB">Book title</h1>
+                        <h4 id="bookAuthorB">Author</h4>
+
+                        <div class="book-details-meta">
+                            <p>Genre: <span id="bookGenreB"></span></p>
+                            <p>Reading status: <span id="bookStatusB"></span></p>
+                        </div>
+                        <div class="book-review-section">
+
+
+                            <h3>Your rating</h3>
+
+                            <p id="bookRatingB"></p>
+
+                            <button type="button" class="saveBtn" onclick="showRatingEditor()" id="editRatingBtn">
+                                Edit rating
+                            </button>
+
+                            <div class="rating-stars" id="ratingEditor" style="display: none;">
+                                <span onclick="selectRating(1)">★</span>
+                                <span onclick="selectRating(2)">★</span>
+                                <span onclick="selectRating(3)">★</span>
+                                <span onclick="selectRating(4)">★</span>
+                                <span onclick="selectRating(5)">★</span>
+
+                                <button type="button" class="saveBtn" onclick="editRating()">Save rating</button>
+                            </div>
+
+
+                            <div class="book-review-section">
+
+                                <h3>Your review</h3>
+
+                                <p id="bookReviewB"></p>
+
+                                <button type="button" class="saveBtn" onclick="showReviewEditor()" id="editReviewBtn">
+                                    Edit review
+                                </button>
+
+                                <div id="reviewEditor" style="display: none;">
+
+                                    <textarea id="bookReviewInput" placeholder="Write your thoughts about this book..."
+                                        rows="5"></textarea>
+
+                                    <button type="button" class="saveBtn" onclick="editReview()" id="saveReviewBtn">
+                                        Save review
+                                    </button>
+
+                                </div>
+                            </div>
+
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </main>
+
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="/js/sidebar.js?ver=1.0"></script>
+    <script src="/js/app.js?ver=1.0"></script>
+
+    <script>
+        console.log("FEATHER:", window.feather);
+        loadBookDetails();
+
+    </script>
+
+</html>

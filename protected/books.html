@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Books</title>
+
+    <link rel="stylesheet" href="/css/books.css">
+    <link rel="stylesheet" href="/css/sidebar.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="wrapper">
+
+        <div id="sidebar-container"></div>
+
+        <div class="books-main">
+
+            <nav class="navbar navbar-expand navbar-light navbar-bg">
+                <a class="sidebar-toggle js-sidebar-toggle">
+                    <i class="hamburger align-self-center"></i>
+                </a>
+            </nav>
+
+            <main class="books-page">
+
+                <header class="books-header">
+                    <h1>Books</h1>
+
+                    <button id="addBookBtn" onclick="addBookOpenModalBooksPage()">
+                        + Add Book
+                    </button>
+                </header>
+
+                <section class="books-controls">
+
+                    <input type="text" id="searchInput" placeholder="Search books..." oninput="searchBooks()">
+
+                    <select id="FilterBooks" onchange="filterBooks()">
+                        <option value="allBooks">Filter by</option>
+                        <option value="readBooks">Read books</option>
+                        <option value="currentlyReading">Currently reading</option>
+                        <option value="ToRead">Not read books</option>
+                    </select>
+
+                    <select id="sortBooks" onchange="sortBooks()">
+                        <option value="">Sort by</option>
+                        <option value="az">A-Z</option>
+                        <option value="rating">Rating</option>
+                        <option value="za">Z-A</option>
+                    </select>
+
+                </section>
+
+                <div class="custom-modal-overlay" id="addBookModalBooksPage" style="display: none;">
+
+                    <div class="custom-modal-inner" style="width: 500px;">
+
+                        <h2 id="bookModalTitle">Add New Book</h2>
+
+                        <hr>
+
+                        <input id="bookTitleBP" type="text" placeholder="Insert Title">
+                        <input id="bookAuthorBP" type="text" placeholder="Insert Author">
+                        <input id="bookGenreBP" type="text" placeholder="Insert Genre">
+
+                        <select id="bookReadingStatusBP">
+                            <option value="" disabled selected>
+                                Select reading status
+                            </option>
+
+                            <option value="read">Read</option>
+                            <option value="currentlyreading">Currently reading</option>
+                            <option value="toread">To read</option>
+                        </select>
+
+                        <div class="button-container">
+
+                            <button type="button" class="pretty-button cancel-btn"
+                                onclick="addBookCloseModalBooksPage()">
+                                Cancel
+                            </button>
+
+                            <button type="button" class="pretty-button" id="bookModalButton"
+                                onclick="addBookBooksPage()">
+                                Add Book
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="books-container" id="booksContainer"></div>
+
+            </main>
+
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="/js/app.js?ver=1.0"></script>
+    <script src="/js/sidebar.js?ver=1.0"></script>
+    <script src="/static/js/app.js"></script>
+    <script src="/js/books.js"></script>
+
+    <script>
+        loadBooks("books");
+    </script>
+
+</body>
+
+</html>
