@@ -6,6 +6,7 @@ const apiBook = express();
 apiBook.get('/api/book/:id',
     auth.requireLogin,
     async (req, res) => {
+        
         try {
             const id = req.params.id;
             const result = await getBookById(id, req.session.userId);
